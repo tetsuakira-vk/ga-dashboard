@@ -1,18 +1,9 @@
 {
-  "generatedAt": "2026-12-21T14:39:12.540Z",
+  "generatedAt": "2026-12-22T00:13:40.178Z",
   "sites": {
     "japaneseunlocked": {
       "label": "Japanese Unlocked",
       "daily": [
-        {
-          "date": "20260624",
-          "sessions": 6,
-          "users": 6,
-          "pageviews": 11,
-          "avgSessionDuration": 151.9559631666667,
-          "pagesPerSession": 1.8333333333333333,
-          "engagementRate": 0.5
-        },
         {
           "date": "20260625",
           "sessions": 15,
@@ -1626,12 +1617,12 @@
         },
         {
           "date": "20261221",
-          "sessions": 42,
-          "users": 29,
-          "pageviews": 104,
-          "avgSessionDuration": 168.43420526190476,
-          "pagesPerSession": 2.4761904761904763,
-          "engagementRate": 0.42857142857142855
+          "sessions": 70,
+          "users": 50,
+          "pageviews": 180,
+          "avgSessionDuration": 250.86496481428568,
+          "pagesPerSession": 2.5714285714285716,
+          "engagementRate": 0.4857142857142857
         }
       ],
       "monthly": [
@@ -1649,7 +1640,7 @@
           "sessions": 157,
           "users": 128,
           "pageviews": 367,
-          "avgSessionDuration": 235.15697106369424,
+          "avgSessionDuration": 235.15697106369427,
           "pagesPerSession": 2.337579617834395,
           "engagementRate": 0.29936305732484075
         },
@@ -1658,7 +1649,7 @@
           "sessions": 447,
           "users": 262,
           "pageviews": 1047,
-          "avgSessionDuration": 191.67167909395977,
+          "avgSessionDuration": 191.6716790939597,
           "pagesPerSession": 2.3422818791946307,
           "engagementRate": 0.5145413870246085
         },
@@ -1676,7 +1667,7 @@
           "sessions": 689,
           "users": 530,
           "pageviews": 1545,
-          "avgSessionDuration": 187.89778367489117,
+          "avgSessionDuration": 187.8977836748912,
           "pagesPerSession": 2.2423802612481856,
           "engagementRate": 0.49782293178519593
         },
@@ -1694,7 +1685,7 @@
           "sessions": 1960,
           "users": 1338,
           "pageviews": 3860,
-          "avgSessionDuration": 247.51215003724482,
+          "avgSessionDuration": 247.51215003724485,
           "pagesPerSession": 1.969387755102041,
           "engagementRate": 0.5122448979591837
         },
@@ -1703,77 +1694,77 @@
           "sessions": 2684,
           "users": 1916,
           "pageviews": 5178,
-          "avgSessionDuration": 232.42271708681076,
+          "avgSessionDuration": 232.4227170868107,
           "pagesPerSession": 1.9292101341281669,
           "engagementRate": 0.46236959761549923
         },
         {
           "month": "202612",
-          "sessions": 2050,
-          "users": 1442,
-          "pageviews": 4040,
-          "avgSessionDuration": 340.0783585936586,
-          "pagesPerSession": 1.9707317073170731,
-          "engagementRate": 0.4634146341463415
+          "sessions": 2078,
+          "users": 1460,
+          "pageviews": 4116,
+          "avgSessionDuration": 340.5423224412896,
+          "pagesPerSession": 1.9807507218479308,
+          "engagementRate": 0.4653512993262753
         }
       ],
       "topPages": [
         {
           "path": "/games/",
-          "pageviews": 962
+          "pageviews": 961
         },
         {
           "path": "/",
-          "pageviews": 562
+          "pageviews": 553
         },
         {
           "path": "/games/battle/",
-          "pageviews": 417
+          "pageviews": 414
         },
         {
           "path": "/hiragana/",
-          "pageviews": 404
+          "pageviews": 397
         },
         {
           "path": "/games/match/",
-          "pageviews": 297
+          "pageviews": 294
         },
         {
           "path": "/games/kanadle/",
-          "pageviews": 265
+          "pageviews": 264
         },
         {
           "path": "/games/rhythm/",
-          "pageviews": 251
+          "pageviews": 246
         },
         {
           "path": "/jlpt/n5/",
-          "pageviews": 175
+          "pageviews": 176
         },
         {
           "path": "/vocab/",
-          "pageviews": 166
+          "pageviews": 162
         },
         {
           "path": "/start/",
-          "pageviews": 157
+          "pageviews": 156
         }
       ],
       "channels": [
         {
           "label": "Organic Search",
-          "sessions": 2102,
-          "users": 1321
+          "sessions": 2060,
+          "users": 1290
         },
         {
           "label": "Direct",
-          "sessions": 788,
-          "users": 720
+          "sessions": 763,
+          "users": 698
         },
         {
           "label": "AI Assistant",
-          "sessions": 77,
-          "users": 43
+          "sessions": 76,
+          "users": 42
         },
         {
           "label": "Referral",
@@ -1782,8 +1773,8 @@
         },
         {
           "label": "Unassigned",
-          "sessions": 18,
-          "users": 18
+          "sessions": 22,
+          "users": 21
         },
         {
           "label": "Organic Social",
@@ -1794,35 +1785,35 @@
       "newVsReturning": [
         {
           "label": "new",
-          "sessions": 2093,
-          "users": 2084
+          "sessions": 2037,
+          "users": 2029
         },
         {
           "label": "returning",
-          "sessions": 551,
-          "users": 249
+          "sessions": 540,
+          "users": 248
         },
         {
           "label": "(not set)",
-          "sessions": 368,
+          "sessions": 363,
           "users": 0
         }
       ],
       "devices": [
         {
           "label": "desktop",
-          "sessions": 2114,
-          "users": 1389
+          "sessions": 2071,
+          "users": 1357
         },
         {
           "label": "mobile",
-          "sessions": 864,
-          "users": 702
+          "sessions": 842,
+          "users": 681
         },
         {
           "label": "tablet",
-          "sessions": 46,
-          "users": 37
+          "sessions": 44,
+          "users": 36
         },
         {
           "label": "smart tv",
@@ -1833,38 +1824,38 @@
       "countries": [
         {
           "label": "United States",
-          "sessions": 900,
-          "users": 599
+          "sessions": 885,
+          "users": 591
         },
         {
           "label": "Japan",
-          "sessions": 283,
-          "users": 180
+          "sessions": 276,
+          "users": 174
         },
         {
           "label": "Indonesia",
-          "sessions": 122,
-          "users": 89
-        },
-        {
-          "label": "India",
-          "sessions": 112,
-          "users": 87
-        },
-        {
-          "label": "Germany",
-          "sessions": 110,
-          "users": 67
+          "sessions": 113,
+          "users": 81
         },
         {
           "label": "Australia",
-          "sessions": 107,
-          "users": 71
+          "sessions": 109,
+          "users": 73
+        },
+        {
+          "label": "India",
+          "sessions": 109,
+          "users": 85
+        },
+        {
+          "label": "Germany",
+          "sessions": 103,
+          "users": 64
         },
         {
           "label": "United Kingdom",
-          "sessions": 100,
-          "users": 63
+          "sessions": 97,
+          "users": 60
         },
         {
           "label": "China",
@@ -1872,41 +1863,41 @@
           "users": 93
         },
         {
-          "label": "Singapore",
-          "sessions": 83,
-          "users": 78
+          "label": "Philippines",
+          "sessions": 79,
+          "users": 59
         },
         {
-          "label": "Philippines",
+          "label": "Singapore",
           "sessions": 78,
-          "users": 60
+          "users": 73
         }
       ],
       "landingPages": [
         {
           "path": "/games",
-          "sessions": 679,
-          "engagementRate": 0.7422680412371134
+          "sessions": 676,
+          "engagementRate": 0.7440828402366864
         },
         {
           "path": "/",
-          "sessions": 421,
-          "engagementRate": 0.38004750593824227
+          "sessions": 414,
+          "engagementRate": 0.38405797101449274
         },
         {
           "path": "/hiragana",
-          "sessions": 169,
-          "engagementRate": 0.31952662721893493
+          "sessions": 165,
+          "engagementRate": 0.3151515151515151
         },
         {
           "path": "/vocab",
-          "sessions": 114,
-          "engagementRate": 0.5877192982456141
+          "sessions": 109,
+          "engagementRate": 0.6055045871559633
         },
         {
           "path": "/games/battle",
-          "sessions": 107,
-          "engagementRate": 0.3644859813084112
+          "sessions": 106,
+          "engagementRate": 0.36792452830188677
         },
         {
           "path": "/grammar/verbs",
@@ -1915,40 +1906,40 @@
         },
         {
           "path": "/games/rhythm",
-          "sessions": 84,
-          "engagementRate": 0.4880952380952381
-        },
-        {
-          "path": "/conversation",
-          "sessions": 72,
-          "engagementRate": 0.4722222222222222
+          "sessions": 79,
+          "engagementRate": 0.4936708860759494
         },
         {
           "path": "/jlpt/n5",
           "sessions": 71,
           "engagementRate": 0.323943661971831
+        },
+        {
+          "path": "/conversation",
+          "sessions": 69,
+          "engagementRate": 0.4782608695652174
         }
       ],
       "sources": [
         {
           "label": "google / organic",
-          "sessions": 1562,
-          "users": 990
+          "sessions": 1544,
+          "users": 972
         },
         {
           "label": "(direct) / (none)",
-          "sessions": 788,
-          "users": 720
+          "sessions": 763,
+          "users": 698
         },
         {
           "label": "bing / organic",
-          "sessions": 347,
-          "users": 217
+          "sessions": 331,
+          "users": 209
         },
         {
           "label": "duckduckgo / organic",
-          "sessions": 98,
-          "users": 60
+          "sessions": 96,
+          "users": 58
         },
         {
           "label": "chatgpt.com / ai-assistant",
@@ -1957,8 +1948,8 @@
         },
         {
           "label": "ecosia.org / organic",
-          "sessions": 45,
-          "users": 21
+          "sessions": 40,
+          "users": 19
         },
         {
           "label": "nar26.r.ag.d.sendibm3.com / referral",
@@ -1966,36 +1957,36 @@
           "users": 23
         },
         {
-          "label": "yahoo / organic",
-          "sessions": 21,
-          "users": 17
+          "label": "(not set)",
+          "sessions": 22,
+          "users": 21
         },
         {
-          "label": "(not set)",
-          "sessions": 18,
-          "users": 18
+          "label": "yahoo / organic",
+          "sessions": 20,
+          "users": 16
         },
         {
           "label": "gemini.google.com / ai-assistant",
-          "sessions": 16,
-          "users": 8
+          "sessions": 15,
+          "users": 7
         }
       ],
       "browsers": [
         {
           "label": "Chrome",
-          "sessions": 1853,
-          "users": 1351
+          "sessions": 1821,
+          "users": 1316
         },
         {
           "label": "Safari",
-          "sessions": 538,
-          "users": 363
+          "sessions": 523,
+          "users": 356
         },
         {
           "label": "Edge",
-          "sessions": 415,
-          "users": 253
+          "sessions": 402,
+          "users": 246
         },
         {
           "label": "Opera",
@@ -2004,8 +1995,8 @@
         },
         {
           "label": "Firefox",
-          "sessions": 70,
-          "users": 56
+          "sessions": 68,
+          "users": 55
         },
         {
           "label": "Android Webview",
@@ -2014,8 +2005,45 @@
         },
         {
           "label": "Samsung Internet",
-          "sessions": 18,
-          "users": 13
+          "sessions": 17,
+          "users": 12
+        },
+        {
+          "label": "(not set)",
+          "sessions": 12,
+          "users": 12
+        }
+      ],
+      "operatingSystems": [
+        {
+          "label": "Windows",
+          "sessions": 1343,
+          "users": 914
+        },
+        {
+          "label": "Android",
+          "sessions": 495,
+          "users": 414
+        },
+        {
+          "label": "Macintosh",
+          "sessions": 393,
+          "users": 260
+        },
+        {
+          "label": "iOS",
+          "sessions": 390,
+          "users": 301
+        },
+        {
+          "label": "Chrome OS",
+          "sessions": 221,
+          "users": 86
+        },
+        {
+          "label": "Linux",
+          "sessions": 102,
+          "users": 88
         },
         {
           "label": "(not set)",
@@ -2023,53 +2051,16 @@
           "users": 13
         }
       ],
-      "operatingSystems": [
-        {
-          "label": "Windows",
-          "sessions": 1372,
-          "users": 939
-        },
-        {
-          "label": "Android",
-          "sessions": 510,
-          "users": 428
-        },
-        {
-          "label": "Macintosh",
-          "sessions": 400,
-          "users": 261
-        },
-        {
-          "label": "iOS",
-          "sessions": 399,
-          "users": 309
-        },
-        {
-          "label": "Chrome OS",
-          "sessions": 223,
-          "users": 89
-        },
-        {
-          "label": "Linux",
-          "sessions": 106,
-          "users": 90
-        },
-        {
-          "label": "(not set)",
-          "sessions": 14,
-          "users": 14
-        }
-      ],
       "cities": [
         {
           "label": "(not set)",
-          "sessions": 341,
-          "users": 283
+          "sessions": 336,
+          "users": 278
         },
         {
           "label": "Singapore",
-          "sessions": 77,
-          "users": 72
+          "sessions": 72,
+          "users": 67
         },
         {
           "label": "Boardman",
@@ -2077,68 +2068,68 @@
           "users": 61
         },
         {
-          "label": "Ashburn",
-          "sessions": 54,
-          "users": 25
-        },
-        {
           "label": "Yokohama",
           "sessions": 52,
           "users": 9
         },
         {
-          "label": "Hong Kong",
-          "sessions": 40,
-          "users": 32
+          "label": "Ashburn",
+          "sessions": 51,
+          "users": 25
         },
         {
-          "label": "Indianapolis",
-          "sessions": 40,
-          "users": 3
+          "label": "Hong Kong",
+          "sessions": 39,
+          "users": 31
         },
         {
           "label": "Ho Chi Minh City",
-          "sessions": 36,
-          "users": 16
+          "sessions": 35,
+          "users": 15
+        },
+        {
+          "label": "Indianapolis",
+          "sessions": 35,
+          "users": 2
+        },
+        {
+          "label": "Brisbane",
+          "sessions": 33,
+          "users": 22
         },
         {
           "label": "Rutherford",
           "sessions": 33,
           "users": 1
-        },
-        {
-          "label": "Brisbane",
-          "sessions": 32,
-          "users": 21
         }
       ],
       "events": [
         {
           "name": "scroll",
           "label": "Scrolled 90%+",
-          "count": 2115
+          "count": 2081
         },
         {
           "name": "click",
           "label": "Outbound link click",
-          "count": 64
-        },
-        {
-          "name": "file_download",
-          "label": "File download",
-          "count": 24
+          "count": 55
         },
         {
           "name": "form_start",
           "label": "Form started",
           "count": 24
+        },
+        {
+          "name": "file_download",
+          "label": "File download",
+          "count": 21
         }
       ],
       "timing": [
         {
-          "day": 6,
-          "hour": 13,
-          "sessions": 32
+          "day": 1,
+          "hour": 12,
+          "sessions": 33
         },
         {
           "day": 0,
@@ -2169,11 +2160,6 @@
           "day": 3,
           "hour": 4,
           "sessions": 30
-        },
-        {
-          "day": 1,
-          "hour": 12,
-          "sessions": 29
         },
         {
           "day": 1,
@@ -2181,19 +2167,24 @@
           "sessions": 28
         },
         {
+          "day": 6,
+          "hour": 13,
+          "sessions": 28
+        },
+        {
+          "day": 1,
+          "hour": 21,
+          "sessions": 27
+        },
+        {
           "day": 2,
           "hour": 3,
           "sessions": 27
         },
         {
-          "day": 6,
-          "hour": 14,
-          "sessions": 27
-        },
-        {
-          "day": 6,
+          "day": 1,
           "hour": 16,
-          "sessions": 27
+          "sessions": 26
         },
         {
           "day": 1,
@@ -2208,11 +2199,6 @@
         {
           "day": 4,
           "hour": 14,
-          "sessions": 26
-        },
-        {
-          "day": 6,
-          "hour": 3,
           "sessions": 26
         },
         {
@@ -2231,19 +2217,14 @@
           "sessions": 25
         },
         {
+          "day": 1,
+          "hour": 13,
+          "sessions": 25
+        },
+        {
           "day": 5,
           "hour": 19,
           "sessions": 25
-        },
-        {
-          "day": 6,
-          "hour": 2,
-          "sessions": 25
-        },
-        {
-          "day": 1,
-          "hour": 13,
-          "sessions": 24
         },
         {
           "day": 2,
@@ -2261,6 +2242,16 @@
           "sessions": 24
         },
         {
+          "day": 6,
+          "hour": 16,
+          "sessions": 24
+        },
+        {
+          "day": 6,
+          "hour": 3,
+          "sessions": 24
+        },
+        {
           "day": 0,
           "hour": 0,
           "sessions": 23
@@ -2268,11 +2259,6 @@
         {
           "day": 0,
           "hour": 2,
-          "sessions": 23
-        },
-        {
-          "day": 1,
-          "hour": 16,
           "sessions": 23
         },
         {
@@ -2293,11 +2279,6 @@
         {
           "day": 4,
           "hour": 23,
-          "sessions": 23
-        },
-        {
-          "day": 6,
-          "hour": 12,
           "sessions": 23
         },
         {
@@ -2336,23 +2317,13 @@
           "sessions": 22
         },
         {
-          "day": 6,
-          "hour": 15,
-          "sessions": 22
-        },
-        {
-          "day": 6,
-          "hour": 17,
-          "sessions": 22
-        },
-        {
           "day": 1,
           "hour": 1,
           "sessions": 21
         },
         {
           "day": 1,
-          "hour": 21,
+          "hour": 19,
           "sessions": 21
         },
         {
@@ -2417,12 +2388,7 @@
         },
         {
           "day": 6,
-          "hour": 0,
-          "sessions": 21
-        },
-        {
-          "day": 6,
-          "hour": 7,
+          "hour": 17,
           "sessions": 21
         },
         {
@@ -2446,6 +2412,11 @@
           "sessions": 20
         },
         {
+          "day": 1,
+          "hour": 20,
+          "sessions": 20
+        },
+        {
           "day": 3,
           "hour": 1,
           "sessions": 20
@@ -2466,28 +2437,13 @@
           "sessions": 20
         },
         {
-          "day": 6,
-          "hour": 11,
-          "sessions": 20
-        },
-        {
-          "day": 6,
-          "hour": 18,
-          "sessions": 20
-        },
-        {
-          "day": 6,
-          "hour": 8,
-          "sessions": 20
-        },
-        {
           "day": 0,
           "hour": 5,
           "sessions": 19
         },
         {
           "day": 1,
-          "hour": 19,
+          "hour": 14,
           "sessions": 19
         },
         {
@@ -2541,21 +2497,6 @@
           "sessions": 19
         },
         {
-          "day": 6,
-          "hour": 1,
-          "sessions": 19
-        },
-        {
-          "day": 6,
-          "hour": 19,
-          "sessions": 19
-        },
-        {
-          "day": 6,
-          "hour": 4,
-          "sessions": 19
-        },
-        {
           "day": 0,
           "hour": 10,
           "sessions": 18
@@ -2627,17 +2568,17 @@
         },
         {
           "day": 6,
-          "hour": 20,
+          "hour": 12,
           "sessions": 18
         },
         {
           "day": 6,
-          "hour": 22,
+          "hour": 15,
           "sessions": 18
         },
         {
           "day": 6,
-          "hour": 5,
+          "hour": 2,
           "sessions": 18
         },
         {
@@ -2652,12 +2593,17 @@
         },
         {
           "day": 1,
-          "hour": 2,
+          "hour": 15,
           "sessions": 17
         },
         {
           "day": 1,
-          "hour": 20,
+          "hour": 17,
+          "sessions": 17
+        },
+        {
+          "day": 1,
+          "hour": 2,
           "sessions": 17
         },
         {
@@ -2692,7 +2638,12 @@
         },
         {
           "day": 6,
-          "hour": 21,
+          "hour": 14,
+          "sessions": 17
+        },
+        {
+          "day": 6,
+          "hour": 8,
           "sessions": 17
         },
         {
@@ -2703,6 +2654,11 @@
         {
           "day": 0,
           "hour": 13,
+          "sessions": 16
+        },
+        {
+          "day": 1,
+          "hour": 18,
           "sessions": 16
         },
         {
@@ -2752,22 +2708,22 @@
         },
         {
           "day": 6,
-          "hour": 6,
+          "hour": 0,
+          "sessions": 16
+        },
+        {
+          "day": 6,
+          "hour": 19,
+          "sessions": 16
+        },
+        {
+          "day": 6,
+          "hour": 7,
           "sessions": 16
         },
         {
           "day": 1,
           "hour": 0,
-          "sessions": 15
-        },
-        {
-          "day": 1,
-          "hour": 14,
-          "sessions": 15
-        },
-        {
-          "day": 1,
-          "hour": 18,
           "sessions": 15
         },
         {
@@ -2811,6 +2767,26 @@
           "sessions": 15
         },
         {
+          "day": 6,
+          "hour": 1,
+          "sessions": 15
+        },
+        {
+          "day": 6,
+          "hour": 18,
+          "sessions": 15
+        },
+        {
+          "day": 6,
+          "hour": 21,
+          "sessions": 15
+        },
+        {
+          "day": 6,
+          "hour": 6,
+          "sessions": 15
+        },
+        {
           "day": 0,
           "hour": 1,
           "sessions": 14
@@ -2823,11 +2799,6 @@
         {
           "day": 0,
           "hour": 6,
-          "sessions": 14
-        },
-        {
-          "day": 1,
-          "hour": 15,
           "sessions": 14
         },
         {
@@ -2867,13 +2838,8 @@
         },
         {
           "day": 6,
-          "hour": 10,
+          "hour": 11,
           "sessions": 14
-        },
-        {
-          "day": 1,
-          "hour": 17,
-          "sessions": 13
         },
         {
           "day": 2,
@@ -2892,7 +2858,7 @@
         },
         {
           "day": 6,
-          "hour": 9,
+          "hour": 4,
           "sessions": 13
         },
         {
@@ -2917,7 +2883,27 @@
         },
         {
           "day": 6,
+          "hour": 10,
+          "sessions": 12
+        },
+        {
+          "day": 6,
+          "hour": 20,
+          "sessions": 12
+        },
+        {
+          "day": 6,
           "hour": 23,
+          "sessions": 12
+        },
+        {
+          "day": 6,
+          "hour": 5,
+          "sessions": 12
+        },
+        {
+          "day": 6,
+          "hour": 9,
           "sessions": 12
         },
         {
@@ -2963,6 +2949,11 @@
         {
           "day": 5,
           "hour": 6,
+          "sessions": 10
+        },
+        {
+          "day": 6,
+          "hour": 22,
           "sessions": 10
         },
         {
@@ -4575,12 +4566,12 @@
         },
         {
           "date": "20261221",
-          "sessions": 53,
-          "users": 52,
-          "pageviews": 64,
-          "avgSessionDuration": 20.19626933962264,
-          "pagesPerSession": 1.2075471698113207,
-          "engagementRate": 0.1509433962264151
+          "sessions": 97,
+          "users": 93,
+          "pageviews": 122,
+          "avgSessionDuration": 43.49444581443299,
+          "pagesPerSession": 1.2577319587628866,
+          "engagementRate": 0.18556701030927836
         }
       ],
       "monthly": [
@@ -4598,7 +4589,7 @@
           "sessions": 70,
           "users": 58,
           "pageviews": 125,
-          "avgSessionDuration": 88.70263805714286,
+          "avgSessionDuration": 88.70263805714285,
           "pagesPerSession": 1.7857142857142858,
           "engagementRate": 0.4142857142857143
         },
@@ -4616,7 +4607,7 @@
           "sessions": 504,
           "users": 465,
           "pageviews": 640,
-          "avgSessionDuration": 52.54180327579366,
+          "avgSessionDuration": 52.541803275793626,
           "pagesPerSession": 1.2698412698412698,
           "engagementRate": 0.2261904761904762
         },
@@ -4625,7 +4616,7 @@
           "sessions": 1036,
           "users": 994,
           "pageviews": 1209,
-          "avgSessionDuration": 28.208667057915058,
+          "avgSessionDuration": 28.208667057915054,
           "pagesPerSession": 1.166988416988417,
           "engagementRate": 0.11196911196911197
         },
@@ -4649,34 +4640,34 @@
         },
         {
           "month": "202612",
-          "sessions": 1898,
-          "users": 1753,
-          "pageviews": 2159,
-          "avgSessionDuration": 20.631911602739727,
-          "pagesPerSession": 1.137513171759747,
-          "engagementRate": 0.11433087460484721
+          "sessions": 1942,
+          "users": 1793,
+          "pageviews": 2217,
+          "avgSessionDuration": 21.785750355818745,
+          "pagesPerSession": 1.1416065911431514,
+          "engagementRate": 0.11688980432543769
         }
       ],
       "topPages": [
         {
           "path": "/",
-          "pageviews": 443
+          "pageviews": 451
         },
         {
           "path": "/label/",
-          "pageviews": 173
+          "pageviews": 172
         },
         {
           "path": "/subgenres/",
-          "pageviews": 61
+          "pageviews": 62
+        },
+        {
+          "path": "/bands/",
+          "pageviews": 47
         },
         {
           "path": "/2026/12/kisaki-reflects-on-50-years-i-ll-be-a-musician-until-i-die/",
           "pageviews": 46
-        },
-        {
-          "path": "/bands/",
-          "pageviews": 43
         },
         {
           "path": "/visual-kei-explained/",
@@ -4688,7 +4679,7 @@
         },
         {
           "path": "/glossary/",
-          "pageviews": 28
+          "pageviews": 29
         },
         {
           "path": "/subgenres/kote-kei/",
@@ -4702,18 +4693,18 @@
       "channels": [
         {
           "label": "Direct",
-          "sessions": 2370,
-          "users": 2366
+          "sessions": 2363,
+          "users": 2358
         },
         {
           "label": "Organic Search",
-          "sessions": 390,
-          "users": 110
+          "sessions": 393,
+          "users": 112
         },
         {
           "label": "Organic Social",
-          "sessions": 90,
-          "users": 85
+          "sessions": 91,
+          "users": 86
         },
         {
           "label": "AI Assistant",
@@ -4722,8 +4713,8 @@
         },
         {
           "label": "Unassigned",
-          "sessions": 9,
-          "users": 8
+          "sessions": 11,
+          "users": 10
         },
         {
           "label": "Referral",
@@ -4734,30 +4725,30 @@
       "newVsReturning": [
         {
           "label": "new",
-          "sessions": 2563,
-          "users": 2573
+          "sessions": 2559,
+          "users": 2569
         },
         {
           "label": "returning",
-          "sessions": 279,
-          "users": 33
+          "sessions": 281,
+          "users": 34
         },
         {
           "label": "(not set)",
-          "sessions": 30,
+          "sessions": 29,
           "users": 0
         }
       ],
       "devices": [
         {
           "label": "desktop",
-          "sessions": 2159,
-          "users": 2117
+          "sessions": 2155,
+          "users": 2112
         },
         {
           "label": "mobile",
-          "sessions": 717,
-          "users": 458
+          "sessions": 720,
+          "users": 459
         },
         {
           "label": "tablet",
@@ -4773,28 +4764,33 @@
         },
         {
           "label": "China",
-          "sessions": 473,
-          "users": 471
+          "sessions": 472,
+          "users": 470
         },
         {
           "label": "United States",
-          "sessions": 450,
-          "users": 217
+          "sessions": 457,
+          "users": 223
         },
         {
           "label": "Brazil",
-          "sessions": 49,
-          "users": 49
+          "sessions": 45,
+          "users": 45
         },
         {
           "label": "Japan",
-          "sessions": 36,
-          "users": 31
+          "sessions": 35,
+          "users": 30
         },
         {
           "label": "United Kingdom",
-          "sessions": 28,
-          "users": 25
+          "sessions": 26,
+          "users": 22
+        },
+        {
+          "label": "Slovakia",
+          "sessions": 21,
+          "users": 2
         },
         {
           "label": "France",
@@ -4802,13 +4798,8 @@
           "users": 18
         },
         {
-          "label": "Slovakia",
-          "sessions": 20,
-          "users": 2
-        },
-        {
           "label": "Spain",
-          "sessions": 20,
+          "sessions": 19,
           "users": 8
         },
         {
@@ -4820,13 +4811,13 @@
       "landingPages": [
         {
           "path": "/",
-          "sessions": 392,
-          "engagementRate": 0.42857142857142855
+          "sessions": 393,
+          "engagementRate": 0.4300254452926209
         },
         {
           "path": "/label",
-          "sessions": 170,
-          "engagementRate": 0.029411764705882353
+          "sessions": 168,
+          "engagementRate": 0.02976190476190476
         },
         {
           "path": "/subgenres",
@@ -4845,8 +4836,8 @@
         },
         {
           "path": "/glossary",
-          "sessions": 27,
-          "engagementRate": 0.4074074074074074
+          "sessions": 28,
+          "engagementRate": 0.42857142857142855
         },
         {
           "path": "/magazines",
@@ -4859,21 +4850,21 @@
           "engagementRate": 0.16
         },
         {
+          "path": "/bands",
+          "sessions": 23,
+          "engagementRate": 0.43478260869565216
+        },
+        {
           "path": "/vk-fashion",
           "sessions": 22,
           "engagementRate": 0.22727272727272727
-        },
-        {
-          "path": "/bands",
-          "sessions": 21,
-          "engagementRate": 0.42857142857142855
         }
       ],
       "sources": [
         {
           "label": "(direct) / (none)",
-          "sessions": 2370,
-          "users": 2366
+          "sessions": 2363,
+          "users": 2358
         },
         {
           "label": "google / organic",
@@ -4882,17 +4873,17 @@
         },
         {
           "label": "bing / organic",
-          "sessions": 62,
+          "sessions": 61,
           "users": 32
         },
         {
           "label": "reddit.com / referral",
-          "sessions": 53,
-          "users": 52
+          "sessions": 54,
+          "users": 53
         },
         {
           "label": "ecosia.org / organic",
-          "sessions": 34,
+          "sessions": 35,
           "users": 13
         },
         {
@@ -4902,8 +4893,8 @@
         },
         {
           "label": "duckduckgo / organic",
-          "sessions": 13,
-          "users": 12
+          "sessions": 14,
+          "users": 13
         },
         {
           "label": "facebook.com / referral",
@@ -4912,8 +4903,8 @@
         },
         {
           "label": "(not set)",
-          "sessions": 9,
-          "users": 8
+          "sessions": 10,
+          "users": 9
         },
         {
           "label": "t.co / referral",
@@ -4924,28 +4915,28 @@
       "browsers": [
         {
           "label": "Chrome",
-          "sessions": 2614,
-          "users": 2361
+          "sessions": 2609,
+          "users": 2355
         },
         {
           "label": "Edge",
-          "sessions": 77,
-          "users": 40
+          "sessions": 78,
+          "users": 41
         },
         {
           "label": "Android Webview",
-          "sessions": 68,
-          "users": 68
+          "sessions": 66,
+          "users": 66
         },
         {
           "label": "Safari",
-          "sessions": 56,
+          "sessions": 57,
           "users": 49
         },
         {
           "label": "Safari (in-app)",
-          "sessions": 32,
-          "users": 31
+          "sessions": 33,
+          "users": 32
         },
         {
           "label": "(not set)",
@@ -4954,8 +4945,8 @@
         },
         {
           "label": "Firefox",
-          "sessions": 8,
-          "users": 8
+          "sessions": 9,
+          "users": 9
         },
         {
           "label": "Opera",
@@ -4966,28 +4957,28 @@
       "operatingSystems": [
         {
           "label": "Windows",
-          "sessions": 1998,
-          "users": 1959
+          "sessions": 1992,
+          "users": 1953
         },
         {
           "label": "Android",
-          "sessions": 641,
+          "sessions": 642,
           "users": 386
         },
         {
           "label": "Linux",
-          "sessions": 88,
-          "users": 88
+          "sessions": 90,
+          "users": 90
         },
         {
           "label": "iOS",
-          "sessions": 82,
-          "users": 75
+          "sessions": 84,
+          "users": 76
         },
         {
           "label": "Macintosh",
           "sessions": 51,
-          "users": 48
+          "users": 47
         },
         {
           "label": "(not set)",
@@ -5008,13 +4999,13 @@
         },
         {
           "label": "(not set)",
-          "sessions": 251,
-          "users": 189
+          "sessions": 250,
+          "users": 188
         },
         {
           "label": "Shenzhen",
-          "sessions": 127,
-          "users": 127
+          "sessions": 129,
+          "users": 129
         },
         {
           "label": "Deer Park",
@@ -5043,8 +5034,8 @@
         },
         {
           "label": "Zhongshan",
-          "sessions": 30,
-          "users": 30
+          "sessions": 28,
+          "users": 28
         },
         {
           "label": "Shanghai",
@@ -5056,7 +5047,7 @@
         {
           "name": "scroll",
           "label": "Scrolled 90%+",
-          "count": 295
+          "count": 303
         },
         {
           "name": "click",
@@ -5073,17 +5064,17 @@
         {
           "day": 1,
           "hour": 16,
-          "sessions": 43
+          "sessions": 48
+        },
+        {
+          "day": 1,
+          "hour": 19,
+          "sessions": 33
         },
         {
           "day": 2,
           "hour": 15,
           "sessions": 33
-        },
-        {
-          "day": 1,
-          "hour": 19,
-          "sessions": 32
         },
         {
           "day": 0,
@@ -5121,6 +5112,16 @@
           "sessions": 28
         },
         {
+          "day": 1,
+          "hour": 15,
+          "sessions": 28
+        },
+        {
+          "day": 1,
+          "hour": 20,
+          "sessions": 28
+        },
+        {
           "day": 2,
           "hour": 11,
           "sessions": 28
@@ -5151,13 +5152,18 @@
           "sessions": 27
         },
         {
-          "day": 6,
-          "hour": 20,
-          "sessions": 26
+          "day": 1,
+          "hour": 12,
+          "sessions": 27
         },
         {
           "day": 1,
-          "hour": 20,
+          "hour": 14,
+          "sessions": 27
+        },
+        {
+          "day": 1,
+          "hour": 17,
           "sessions": 25
         },
         {
@@ -5173,16 +5179,6 @@
         {
           "day": 5,
           "hour": 9,
-          "sessions": 25
-        },
-        {
-          "day": 6,
-          "hour": 11,
-          "sessions": 25
-        },
-        {
-          "day": 6,
-          "hour": 18,
           "sessions": 25
         },
         {
@@ -5191,8 +5187,13 @@
           "sessions": 24
         },
         {
+          "day": 6,
+          "hour": 18,
+          "sessions": 24
+        },
+        {
           "day": 1,
-          "hour": 12,
+          "hour": 13,
           "sessions": 23
         },
         {
@@ -5216,16 +5217,6 @@
           "sessions": 23
         },
         {
-          "day": 6,
-          "hour": 21,
-          "sessions": 23
-        },
-        {
-          "day": 1,
-          "hour": 13,
-          "sessions": 22
-        },
-        {
           "day": 2,
           "hour": 1,
           "sessions": 22
@@ -5242,7 +5233,7 @@
         },
         {
           "day": 6,
-          "hour": 12,
+          "hour": 11,
           "sessions": 22
         },
         {
@@ -5292,7 +5283,7 @@
         },
         {
           "day": 6,
-          "hour": 13,
+          "hour": 20,
           "sessions": 21
         },
         {
@@ -5352,7 +5343,7 @@
         },
         {
           "day": 6,
-          "hour": 1,
+          "hour": 21,
           "sessions": 20
         },
         {
@@ -5371,6 +5362,11 @@
           "sessions": 19
         },
         {
+          "day": 6,
+          "hour": 12,
+          "sessions": 19
+        },
+        {
           "day": 0,
           "hour": 9,
           "sessions": 18
@@ -5382,22 +5378,12 @@
         },
         {
           "day": 1,
-          "hour": 14,
-          "sessions": 18
-        },
-        {
-          "day": 1,
-          "hour": 15,
-          "sessions": 18
-        },
-        {
-          "day": 1,
-          "hour": 17,
-          "sessions": 18
-        },
-        {
-          "day": 1,
           "hour": 2,
+          "sessions": 18
+        },
+        {
+          "day": 1,
+          "hour": 22,
           "sessions": 18
         },
         {
@@ -5407,6 +5393,11 @@
         },
         {
           "day": 5,
+          "hour": 1,
+          "sessions": 18
+        },
+        {
+          "day": 6,
           "hour": 1,
           "sessions": 18
         },
@@ -5423,11 +5414,6 @@
         {
           "day": 0,
           "hour": 6,
-          "sessions": 17
-        },
-        {
-          "day": 1,
-          "hour": 22,
           "sessions": 17
         },
         {
@@ -5473,11 +5459,6 @@
         {
           "day": 6,
           "hour": 17,
-          "sessions": 17
-        },
-        {
-          "day": 6,
-          "hour": 23,
           "sessions": 17
         },
         {
@@ -5527,16 +5508,6 @@
         },
         {
           "day": 6,
-          "hour": 10,
-          "sessions": 16
-        },
-        {
-          "day": 6,
-          "hour": 14,
-          "sessions": 16
-        },
-        {
-          "day": 6,
           "hour": 16,
           "sessions": 16
         },
@@ -5582,12 +5553,7 @@
         },
         {
           "day": 6,
-          "hour": 3,
-          "sessions": 15
-        },
-        {
-          "day": 6,
-          "hour": 8,
+          "hour": 14,
           "sessions": 15
         },
         {
@@ -5598,6 +5564,11 @@
         {
           "day": 0,
           "hour": 2,
+          "sessions": 14
+        },
+        {
+          "day": 1,
+          "hour": 18,
           "sessions": 14
         },
         {
@@ -5642,12 +5613,17 @@
         },
         {
           "day": 6,
-          "hour": 7,
+          "hour": 10,
           "sessions": 14
         },
         {
           "day": 6,
-          "hour": 9,
+          "hour": 13,
+          "sessions": 14
+        },
+        {
+          "day": 6,
+          "hour": 8,
           "sessions": 14
         },
         {
@@ -5662,7 +5638,7 @@
         },
         {
           "day": 1,
-          "hour": 18,
+          "hour": 21,
           "sessions": 13
         },
         {
@@ -5698,6 +5674,21 @@
         {
           "day": 5,
           "hour": 8,
+          "sessions": 13
+        },
+        {
+          "day": 6,
+          "hour": 23,
+          "sessions": 13
+        },
+        {
+          "day": 6,
+          "hour": 7,
+          "sessions": 13
+        },
+        {
+          "day": 6,
+          "hour": 9,
           "sessions": 13
         },
         {
@@ -5757,12 +5748,12 @@
         },
         {
           "day": 6,
-          "hour": 15,
+          "hour": 2,
           "sessions": 12
         },
         {
           "day": 6,
-          "hour": 2,
+          "hour": 3,
           "sessions": 12
         },
         {
@@ -5809,21 +5800,6 @@
           "day": 5,
           "hour": 23,
           "sessions": 11
-        },
-        {
-          "day": 6,
-          "hour": 19,
-          "sessions": 11
-        },
-        {
-          "day": 6,
-          "hour": 6,
-          "sessions": 11
-        },
-        {
-          "day": 1,
-          "hour": 21,
-          "sessions": 10
         },
         {
           "day": 3,
@@ -5866,6 +5842,16 @@
           "sessions": 10
         },
         {
+          "day": 6,
+          "hour": 19,
+          "sessions": 10
+        },
+        {
+          "day": 6,
+          "hour": 6,
+          "sessions": 10
+        },
+        {
           "day": 3,
           "hour": 13,
           "sessions": 9
@@ -5897,7 +5883,7 @@
         },
         {
           "day": 6,
-          "hour": 22,
+          "hour": 15,
           "sessions": 9
         },
         {
@@ -5909,6 +5895,11 @@
           "day": 4,
           "hour": 3,
           "sessions": 8
+        },
+        {
+          "day": 6,
+          "hour": 22,
+          "sessions": 5
         }
       ]
     }
